@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Image Gallery</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>My Image Gallery</h1>
+    <p>click on any image to view full size</p>
+  </header>
+
+  <!-- filter buttons -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="animals">Animals</button>
+  </div>
+
+  <!-- gallery -->
+  <div class="gallery" id="gallery">
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/river/400/300" alt="Mountain river">
+      <div class="caption">Mountain River</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/cityroad/400/300" alt="City road">
+      <div class="caption">City Road</div>
+    </div>
+    <div class="gallery-item" data-category="animals">
+      <img src="https://picsum.photos/seed/dog/400/300" alt="Dog">
+      <div class="caption">Cute Dog</div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/field/400/300" alt="Field">
+      <div class="caption">Green Field</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/buildings/400/300" alt="Buildings">
+      <div class="caption">City Buildings</div>
+    </div>
+    <div class="gallery-item" data-category="animals">
+      <img src="https://picsum.photos/seed/bird/400/300" alt="Bird">
+      <div class="caption">Small Bird</div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/seed/lake/400/300" alt="Lake">
+      <div class="caption">Calm Lake</div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/seed/street/400/300" alt="Street">
+      <div class="caption">Night Street</div>
+    </div>
+  </div>
+
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="closeBtn">&times;</button>
+    <button class="lightbox-nav" id="prevBtn">&#10094;</button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lightbox-nav" id="nextBtn">&#10095;</button>
+    <p class="caption-text" id="lightboxCaption"></p>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
